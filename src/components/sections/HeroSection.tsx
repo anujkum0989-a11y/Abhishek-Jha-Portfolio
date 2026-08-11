@@ -259,7 +259,7 @@ export default function HeroSection({ onOpenResume }: { onOpenResume?: () => voi
                 <div className="absolute bottom-3 left-3 right-3 sm:bottom-5 sm:left-5 sm:right-5 p-3.5 sm:p-4 rounded-2xl bg-gradient-to-b from-zinc-950/85 via-zinc-950/70 to-zinc-950/55 backdrop-blur-xl shadow-xl border border-white/[0.14] flex items-center justify-between">
                   <div>
                     <h3 className="font-heading font-extrabold text-xs sm:text-sm text-white">
-                      {RESUME_DATA.personalInfo.name}
+                      Abhishek Blessed Jha
                     </h3>
                     <p className="font-mono text-[9px] sm:text-[10px] text-[#FFCD75] font-bold tracking-wider uppercase">
                       Edinburgh Napier Alumnus

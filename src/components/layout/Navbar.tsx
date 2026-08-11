@@ -58,7 +58,7 @@ export default function Navbar({ onToggleMobileNav }: { onToggleMobileNav: () =>
           </div>
           <div className="flex flex-col">
             <span className="font-heading font-bold text-sm text-white group-hover:text-[#FFCD75] transition-colors leading-tight">
-              Abhishek Jha
+              Abhishek Blessed Jha
             </span>
             <span className="font-mono text-[10px] text-zinc-400 font-semibold tracking-wide">
               Entrepreneur
