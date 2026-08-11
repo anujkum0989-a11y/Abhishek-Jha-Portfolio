@@ -274,10 +274,10 @@ export default function ContactSection() {
                   <div>
                     <span className="text-zinc-500 block text-[10px] uppercase tracking-wider">Email</span>
                     <a
-                      href={`mailto:${RESUME_DATA.personalInfo.email}`}
+                      href="mailto:ablessjha@gmail.com"
                       className="text-white hover:text-[#FFCD75] transition-colors font-bold"
                     >
-                      {RESUME_DATA.personalInfo.email}
+                      ablessjha@gmail.com
                     </a>
                   </div>
                 </div>
@@ -286,7 +286,7 @@ export default function ContactSection() {
                   <MapPin className="w-4 h-4 text-[#FFCD75] shrink-0 mt-0.5" />
                   <div>
                     <span className="text-zinc-500 block text-[10px] uppercase tracking-wider">Base Location</span>
-                    <span className="text-white font-bold">Edinburgh, UK & Global</span>
+                    <span className="text-white font-bold">BHU, Varanasi</span>
                   </div>
                 </div>
 

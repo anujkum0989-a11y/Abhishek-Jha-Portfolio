@@ -142,11 +142,41 @@ export const RESUME_DATA = {
 
   experience: [
     {
+      id: "exp-6",
+      company: "Medbridge AI",
+      role: "CEO & Founder",
+      period: "June 2025 – Present",
+      isCurrent: true,
+      location: "International",
+      description: "Leading Medbridge AI, an Enterprise AI Healthcare Platform focused on transforming healthcare delivery through advanced artificial intelligence solutions.",
+      highlights: [
+        "Founded and launched an Enterprise AI Healthcare Platform to drive innovation in healthcare technology.",
+        "Spearheading strategic vision and product development for AI-driven healthcare solutions.",
+        "Building partnerships and establishing market presence in the healthcare AI sector."
+      ],
+      skillsUsed: ["AI & Healthcare", "Enterprise Strategy", "Product Leadership", "Startup Operations"]
+    },
+    {
+      id: "exp-5",
+      company: "Aronofy & Medbridge",
+      role: "CEO & Founder",
+      period: "May 2025 – Present",
+      isCurrent: true,
+      location: "International",
+      description: "Leading Aronofy, a career and internship platform connecting job seekers with verified recruiters and quality opportunities across industries.",
+      highlights: [
+        "Founded and launched a career platform focused on internships, job opportunities, and verified recruiter connections.",
+        "Developing scalable solutions to bridge the gap between job seekers and quality employment opportunities.",
+        "Building a trusted ecosystem with verified recruiters and streamlined application processes."
+      ],
+      skillsUsed: ["Platform Strategy", "Recruitment Tech", "Business Development", "Startup Leadership"]
+    },
+    {
       id: "exp-1",
       company: "Emily International",
       role: "Director",
-      period: "2023 – Present",
-      isCurrent: true,
+      period: "2023 – April 2025",
+      isCurrent: false,
       location: "International",
       description: "Directing overall enterprise strategy, global expansion, strategic joint ventures, and high-level corporate governance.",
       highlights: [

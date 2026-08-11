@@ -147,13 +147,13 @@ export default function Footer() {
               Direct Contact
             </span>
             <a
-              href={`mailto:${RESUME_DATA.personalInfo.email}`}
+              href="mailto:ablessjha@gmail.com"
               className="block font-mono text-[12px] font-bold text-zinc-300 hover:text-[#FFCD75] transition-colors truncate"
             >
-              {RESUME_DATA.personalInfo.email}
+              ablessjha@gmail.com
             </a>
             <span className="block font-mono text-[11px] text-zinc-400">
-              Edinburgh, UK & Global
+              BHU, Varanasi
             </span>
           </div>
         </div>
