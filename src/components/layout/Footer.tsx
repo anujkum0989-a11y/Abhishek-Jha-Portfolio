@@ -119,7 +119,7 @@ export default function Footer() {
                 AJ
               </div>
               <span className="font-heading font-extrabold text-lg text-white">
-                Abhishek Jha
+                Abhishek Blessed Jha
               </span>
             </div>
             <p className="font-body text-[13px] text-zinc-400 max-w-sm leading-[1.7]">
@@ -160,7 +160,7 @@ export default function Footer() {
 
         {/* Copyright & Technical Signature */}
         <div className="flex flex-col sm:flex-row items-center justify-between gap-4 font-mono text-[11px] text-zinc-500">
-          <p>© {year} Abhishek Jha. All Rights Reserved.</p>
+          <p>© {year} Abhishek Blessed Jha. All Rights Reserved.</p>
           <p>Crafted with Next.js 15 & GSAP</p>
         </div>
       </div>
