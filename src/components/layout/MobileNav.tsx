@@ -9,6 +9,7 @@ const NAV_ITEMS = [
   { label: "About Me", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Work Experience", href: "#experience" },
+  { label: "Civil Society", href: "#civil-society" },
   { label: "Education", href: "#education" },
   { label: "Skills & Languages", href: "#skills" },
   { label: "Projects Showcase", href: "#projects" },
@@ -69,7 +70,18 @@ export default function MobileNav({
             <a
               key={item.label}
               href={item.href}
-              onClick={onClose}
+              onClick={(e) => {
+                const target = document.getElementById(item.href.slice(1));
+                if (target) {
+                  e.preventDefault();
+                  const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+                  onClose();
+                  target.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+                  window.history.replaceState(null, "", item.href);
+                } else {
+                  onClose();
+                }
+              }}
               className="py-3 px-4 rounded-xl text-sm font-semibold text-zinc-300 hover:text-[#FFCD75] hover:bg-white/5 transition-all flex items-center justify-between min-h-[44px]"
             >
               <span>{item.label}</span>

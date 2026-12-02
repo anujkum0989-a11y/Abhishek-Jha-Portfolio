@@ -98,6 +98,56 @@ export interface GalleryItem {
   caption: string;
 }
 
+export interface CivilSocietyMetric {
+  value: string;
+  label: string;
+  icon: "Layers" | "Users" | "HeartHandshake" | "MapPin" | "Megaphone" | "IndianRupee";
+}
+
+export interface CommunityLeadership {
+  partLabel: string;
+  heading: string;
+  position: string;
+  organization: string;
+  location: string;
+  period: string;
+  engagement: string;
+  metrics: CivilSocietyMetric[];
+  responsibilities: string[];
+  focusAreas: string[];
+}
+
+export interface CreativeWorkTimelineItem {
+  period: string;
+  title: string;
+  description: string;
+  isOngoing?: boolean;
+}
+
+export interface CreativeWorkDiscipline {
+  title: string;
+  subtitle: string;
+  icon: "Theater" | "Clapperboard" | "Drama" | "Megaphone";
+}
+
+export interface CreativeWorkData {
+  partLabel: string;
+  heading: string;
+  category: string;
+  period: string;
+  status: string;
+  contributions: string[];
+  disciplines: CreativeWorkDiscipline[];
+  timeline: CreativeWorkTimelineItem[];
+}
+
+export interface CivilSocietyData {
+  eyebrow: string;
+  intro: string;
+  communityLeadership: CommunityLeadership;
+  creativeWork: CreativeWorkData;
+}
+
 export const RESUME_DATA = {
   personalInfo: {
     name: "Abhishek Jha",
@@ -593,5 +643,79 @@ export const RESUME_DATA = {
       image: "https://images.unsplash.com/photo-1556761175-5973dc0f32e7?q=80&w=800&auto=format&fit=crop",
       caption: "Finalizing European distribution joint venture for Emily International."
     }
-  ] as GalleryItem[]
+  ] as GalleryItem[],
+
+  civilSociety: {
+    eyebrow: "Social Impact & Creative Pursuits",
+    intro:
+      "Beyond commercial leadership, a commitment to community development, social awareness, and creative expression has shaped a meaningful part of the professional journey.",
+    communityLeadership: {
+      partLabel: "Part A — Community Leadership & Social Impact",
+      heading: "Community Leadership & Social Impact",
+      position: "Project Coordinator",
+      organization: "Eternal Life Religious Charity Trust",
+      location: "Varanasi, India",
+      period: "2020 – 2025",
+      engagement: "Part-time",
+      metrics: [
+        { value: "28", label: "Community Programmes", icon: "Layers" },
+        { value: "5,000", label: "People Reached Annually", icon: "Users" },
+        { value: "32", label: "Volunteers Coordinated", icon: "HeartHandshake" },
+        { value: "11", label: "Locations", icon: "MapPin" },
+        { value: "78", label: "Awareness Drives", icon: "Megaphone" },
+        { value: "₹10.5 Lakh", label: "Budget Managed", icon: "IndianRupee" },
+      ],
+      responsibilities: [
+        "Planned and delivered 28 community programmes covering education, health camps, food distribution, and women's empowerment, reaching approximately 5,000 people annually.",
+        "Recruited, trained, and coordinated a team of 32 volunteers across 11 locations.",
+        "Organised 78 awareness drives and events focused on hygiene, literacy, and elder care.",
+        "Developed working relationships with local schools, hospitals, panchayats, and other NGOs to expand the Trust's outreach.",
+        "Prepared activity reports, managed budgets of approximately INR 10.5 lakh, and maintained documentation for donors and trustees.",
+        "Established the Trust's website and digital records system in 2020.",
+      ],
+      focusAreas: [
+        "Education",
+        "Health Camps",
+        "Food Distribution",
+        "Women's Empowerment",
+        "Hygiene & Literacy",
+        "Elder Care",
+        "Digital Records (Est. 2020)",
+      ],
+    },
+    creativeWork: {
+      partLabel: "Part B — Film Production, Acting & Theatre",
+      heading: "Film Production, Acting & Theatre",
+      category: "Film Production, Acting and Theatre — Social Activism",
+      period: "2017 – Present",
+      status: "Ongoing",
+      contributions: [
+        "Work in film production, acting, and theatre as an actor and producer, using performance as a medium for social activism.",
+        "Communicate social-cause messages directly to the public through skits, dance performances, and short dramas.",
+        "Participated in similar performance and theatre activities during school and college years before continuing this work on an ongoing basis from 2017.",
+      ],
+      disciplines: [
+        { title: "Acting", subtitle: "Actor & Stage", icon: "Theater" },
+        { title: "Film Production", subtitle: "Producer", icon: "Clapperboard" },
+        { title: "Theatre & Skits", subtitle: "Dance & Short Dramas", icon: "Drama" },
+        { title: "Social Awareness", subtitle: "Public Activism", icon: "Megaphone" },
+      ],
+      timeline: [
+        {
+          period: "School & College Years",
+          title: "Formative Performance & Theatre",
+          description:
+            "Participated in performance and theatre activities during school and college years, building foundational stage presence and public expression.",
+          isOngoing: false,
+        },
+        {
+          period: "2017 – Present",
+          title: "Film Production, Acting & Theatre — Social Activism",
+          description:
+            "Ongoing work as an actor and producer communicating social-cause messages directly to the public through skits, dance performances, and short dramas.",
+          isOngoing: true,
+        },
+      ],
+    },
+  } as CivilSocietyData
 };

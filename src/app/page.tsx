@@ -9,6 +9,7 @@ import HeroSection from "@/components/sections/HeroSection";
 import AboutSection from "@/components/sections/AboutSection";
 import ServicesSection from "@/components/sections/ServicesSection";
 import ExperienceSection from "@/components/sections/ExperienceSection";
+import CivilSocietySection from "@/components/sections/CivilSocietySection";
 import EducationSection from "@/components/sections/EducationSection";
 import SkillsSection from "@/components/sections/SkillsSection";
 import ProjectsSection from "@/components/sections/ProjectsSection";
@@ -46,6 +47,7 @@ export default function Home() {
           <AboutSection onOpenResume={() => setIsResumeOpen(true)} />
           <ServicesSection />
           <ExperienceSection />
+          <CivilSocietySection />
           <EducationSection />
           <SkillsSection />
           <ProjectsSection onSelectProject={setSelectedProject} />

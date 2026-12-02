@@ -8,6 +8,7 @@ const NAV_ITEMS = [
   { label: "About", href: "#about" },
   { label: "Services", href: "#services" },
   { label: "Experience", href: "#experience" },
+  { label: "Civil Society", href: "#civil-society" },
   { label: "Skills", href: "#skills" },
   { label: "Projects", href: "#projects" },
   { label: "Testimonials", href: "#testimonials" },
@@ -17,6 +18,18 @@ const NAV_ITEMS = [
 export default function Navbar({ onToggleMobileNav }: { onToggleMobileNav: () => void }) {
   const [activeSection, setActiveSection] = useState("hero");
   const [isScrolled, setIsScrolled] = useState(false);
+
+  const handleNavClick = (e: React.MouseEvent<HTMLAnchorElement>, href: string) => {
+    const id = href.slice(1);
+    const target = document.getElementById(id);
+    if (!target) return;
+
+    e.preventDefault();
+    const prefersReducedMotion = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
+    target.scrollIntoView({ behavior: prefersReducedMotion ? "auto" : "smooth", block: "start" });
+    setActiveSection(id);
+    window.history.replaceState(null, "", href);
+  };
 
   useEffect(() => {
     const handleScroll = () => {
@@ -33,6 +46,7 @@ export default function Navbar({ onToggleMobileNav }: { onToggleMobileNav: () =>
       }
     };
 
+    handleScroll();
     window.addEventListener("scroll", handleScroll, { passive: true });
     return () => window.removeEventListener("scroll", handleScroll);
   }, []);
@@ -74,8 +88,9 @@ export default function Navbar({ onToggleMobileNav }: { onToggleMobileNav: () =>
               <a
                 key={item.href}
                 href={item.href}
+                onClick={(e) => handleNavClick(e, item.href)}
                 data-cursor={item.label}
-                className="px-4 py-1.5 font-mono text-[11px] font-semibold rounded-full transition-all duration-300"
+                className="px-3 2xl:px-4 py-1.5 font-mono text-[11px] font-semibold rounded-full transition-all duration-300 whitespace-nowrap"
                 style={{
                   backgroundColor: isActive ? "var(--accent-primary)" : "transparent",
                   color: isActive ? "#09090B" : "var(--text-muted)",
